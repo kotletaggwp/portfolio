@@ -1757,7 +1757,7 @@
     if (!isNaN(modified) && Date.now() - modified > 5000) {
       const el = document.getElementById('updated');
       el.textContent = modified.toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' });
-      el.setAttribute('datetime', modified.toISOString().slice(0, 10));
+      el.setAttribute('datetime', modified.toLocaleDateString('sv-SE'));
     }
   })();
   </script>
