@@ -630,7 +630,7 @@
       </div>
     </div>
     <div class="bottombar">
-      <span>Last updated <time id="updated" datetime="2026-12-07">Dec 7, 2026</time></span>
+      <span>Last updated <time id="updated" datetime="2026-12-12">Dec 12, 2026</time></span>
       <span>Hold and drag the gallery ↔</span>
     </div>
     <div class="gallery" id="gallery" aria-label="Gallery">
@@ -1753,6 +1753,12 @@
         node.nodeValue = v;
       }
     });
+    const modified = new Date(document.lastModified);
+    if (!isNaN(modified) && Date.now() - modified > 5000) {
+      const el = document.getElementById('updated');
+      el.textContent = modified.toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' });
+      el.setAttribute('datetime', modified.toISOString().slice(0, 10));
+    }
   })();
   </script>
   <div class="me-photos" id="me-photos" aria-hidden="true">
