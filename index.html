@@ -362,7 +362,7 @@
     #preview-book .bk-leaf.is-bending .bk-seg.a > .bk-face.front::after { background: linear-gradient(90deg, rgba(40,25,5,.14), rgba(40,25,5,.05) 8%, rgba(40,25,5,0) 20%); }
     #preview-book .bk-leaf.is-bending .bk-seg.a > .bk-face.back::after  { background: linear-gradient(270deg, rgba(40,25,5,.14), rgba(40,25,5,.05) 8%, rgba(40,25,5,0) 20%); }
     #preview-book .bk-count { display: none; position: absolute; top: 100%; left: 0; right: 0; margin-top: 10px; text-align: center; font-size: 12px; }
-    @media (hover: none) { #preview-book .bk-count { display: block; } }
+    @media (hover: none) { #preview-book .bk-count { display: block; } #book-counter.is-on { display: none; } }
     #preview-tiles {
       position: relative; max-width: none; max-height: none; height: auto; aspect-ratio: var(--tw) / var(--th);
       width: calc(.88 * min(calc(100vw - 2 * max(var(--pad) + 14vw, 232px)), 1340px, calc((100vh - var(--gallery-h) - 2 * var(--pad)) * 2.181)));
